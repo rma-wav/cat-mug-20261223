@@ -1,0 +1,10 @@
+{
+  "name": "cat-mug-20261223",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Code-only 1024x1024 illustration: an innocent cat beside a knocked-over coffee mug",
+  "scripts": {
+    "start": "node main.ts"
+  }
+}
